@@ -1,0 +1,11 @@
+name: Villagerleash
+version: '${project.version}'
+main: ml.codeboy.villagerleash.Villagerleash
+api-version: 1.15
+authors: [ codeboy ]
+description: yeah slaves!!!
+website: codeboy.ml
+
+permissions:
+  leash.use:
+    default: true
