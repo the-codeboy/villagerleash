@@ -3,8 +3,8 @@ version: '${project.version}'
 main: ml.codeboy.villagerleash.Villagerleash
 api-version: 1.15
 authors: [ codeboy ]
-description: yeah slaves!!!
-website: codeboy.ml
+description: Leash villagers, animals and hostile mobs with an ordinary lead.
+website: https://the-codeboy.com
 
 permissions:
   leash.use:
